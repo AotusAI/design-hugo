@@ -1,0 +1,18 @@
+{
+  "adapter": "hugo",
+  "pages": [
+    {
+      "html": "rendered/index.html",
+      "clicks": [
+        {
+          "id": "title",
+          "expect": "layouts/index.html:2"
+        },
+        {
+          "id": "footer",
+          "expect": "layouts/partials/footer.html:1"
+        }
+      ]
+    }
+  ]
+}
