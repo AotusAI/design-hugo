@@ -14,5 +14,19 @@
         }
       ]
     }
-  ]
+  ],
+  "project": {
+    "archetypes/default.md": "---\ntitle: \"\"\n---\n",
+    "content/_index.md": "---\ntitle: Home\n---\n",
+    "hugo.toml": "baseURL = \"https://example.org/\"\ntitle = \"Acme\"\n",
+    "layouts/_default/baseof.html": "<body>\n  {{ block \"main\" . }}{{ end }}\n</body>\n",
+    "layouts/index.html": "{{ define \"main\" }}\n  <h1 class=\"hero\">Hugo landing headline</h1>\n{{ end }}\n",
+    "layouts/partials/footer.html": "<footer class=\"footer\">Hugo footer text</footer>\n"
+  },
+  "production": {
+    "public/index.html": "<h1 class=\"hero\">Hugo landing headline</h1>\n"
+  },
+  "rendered": {
+    "index.html": "<body><h1 id=\"title\" class=\"hero\">Hugo landing headline</h1><footer id=\"footer\" class=\"footer\">Hugo footer text</footer></body>\n"
+  }
 }
